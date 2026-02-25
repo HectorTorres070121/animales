@@ -14,6 +14,7 @@ public class Main {
         lobo.raza="mnexicano";
         lobo.sonido="auya";
         lobo.hacerSonido();
-        //el coddigo ya es funcional
+        //el coddigo ya es funcional solo es cuestion dde agregar mas objetos
+        //gracias profe 
     }
 }
